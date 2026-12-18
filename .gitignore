@@ -1,0 +1,15 @@
+# личные заметки и план, не коммитим
+.docs/
+# сборка Xcode и SwiftPM
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+# macOS мусор
+.DS_Store
+# собранное приложение
+build/
+# скрипт для демо-гифок, держим локально
+scripts/demo/
+# настройки редактора
+.vscode/
